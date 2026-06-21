@@ -34788,5 +34788,12 @@
     "author": "bryanbans",
     "description": "Sync your notes to Notion pages, converting wiki-links along the way. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bryanbans/Notional"
+  },
+  {
+    "id": "filamental",
+    "name": "Filamental",
+    "author": "Scott Turnbull",
+    "description": "View your project vault in 3D using Filamental. Both apps use the same markdown files, so your notes stay in sync automatically. Free forever for one project — Pro for professional and commercial use.",
+    "repo": "Scottnine/obsidian-filamental"
   }
 ]
